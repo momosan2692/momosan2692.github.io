@@ -8,6 +8,7 @@ cover-img: /assets/img/header/2026-04-18/QUANTUM.png
 thumbnail-img: /assets/img/header/2026-04-18/QUANTUM.png
 published: true
 pinned: true
+nolist: true
 ---
 
 ## 0. Aolani Cloud 融資案與黃仁勳事件:前因,以及還沒解開的難處
